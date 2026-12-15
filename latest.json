@@ -1,16 +1,16 @@
-﻿{
-    "mac":  {
-                "version":  "2026.1214.1957",
-                "build":  "1928",
-                "eid":  "nXlnHWqQccd2y0eYG30DhcetnOWScVY1qcDMniVh/N6/6JsQS61phQ9V6T1NBpFpsLryjobXbpw4oXcyedU5ndQ2Ve6oyISLrb/8MJ2DtOGkndIEVGDM/dmflGdB7YLEHmK9qlkicP7tqDnH8Xx14u4xLmzDd5L5LpUFASyjy1qheBDMvTCeoeFBQ6D1MvCNzWEy8L1yGcMbrNmbGyotjMui3heWocr/KDiYmHg2vEJ9G1FZl9lq/tjWH/yvgZJzFbz13Dv+gZgy2dTxb2PMkinD8Ws7WdgGNQgSVozxr+WQKnSjgoxQBKUSQA2IZrW8our3jXhcZ2yS5Qy3L6SIVw==",
-                "name":  "Forge (Mac).dmg",
-                "size":  128604855
-            },
-    "windows":  {
-                    "version":  "2026.1215.0937",
-                    "build":  "1938",
-                    "eid":  "J+04O2l6SQPhaX17OQw0Kfv9M8iXnIlolIzaoYKJXVD8N9K3IpkyMEr8KJE/VCrbNpZ3B8WXAGwf6nB6wGgcqFUWAYeti5vjtK1bU4oroAWR3TloYA/12L2bKQQ2nZxeYlHtndZDQTasjxU95WBksWZX9CVtjvDukiX976g7mJZKOyLIlWTH5dVVqN6QB3nNrbTcDQZGZVxwpGVHVCbr+jkwOS1SL1ZqWwGFHJ0HqzXMSFZzoahXHgN+iVYM4gxpYU66CS0hIDKeBjDZzghgoLT+L2w1xhp2MnZjKV6UyQxC7WEbKG6zNKRAwcwq9P8q38Cs6a8E9c+1ujYckHKxBQ==",
-                    "name":  "Forge Setup (Windows).exe",
-                    "size":  64289015
-                }
+{
+  "mac": {
+    "version": "2026.1215.1315",
+    "build": "1946",
+    "eid": "HS8m2EqVhJx6Pa0fZNHmHm6yICiyB5WCdfc5kZxCXNA78P3wpciMzuHn6m6LLIxYkPgu9Zzrj/nfsSl4mI8DcTspCFn1Mw+iJH5hGbruXRqJ5h6UM/YJyoFP74mIZWCfIBfjaTr+0xiBinZjweCn0rToAlmEz5939VdwIInMKVBQ7Ne2bvenLsuuEyf43qon2FEZDsnGlXmUuyR5kcg4MTQ6309yAmbKllZzSjDej3z7ewae4krOVy2uDhnKQljfYn++1RvXTLd58XX1HQ8zymCVOJ3adqOmCdHIlcvJa8MzM6NMsRfYzvYkTpPBZndS6Aie++6f31xvPGnQzfTv7g==",
+    "name": "Forge (Mac).dmg",
+    "size": 128652358
+  },
+  "windows": {
+    "version": "2026.1215.0937",
+    "build": "1938",
+    "eid": "J+04O2l6SQPhaX17OQw0Kfv9M8iXnIlolIzaoYKJXVD8N9K3IpkyMEr8KJE/VCrbNpZ3B8WXAGwf6nB6wGgcqFUWAYeti5vjtK1bU4oroAWR3TloYA/12L2bKQQ2nZxeYlHtndZDQTasjxU95WBksWZX9CVtjvDukiX976g7mJZKOyLIlWTH5dVVqN6QB3nNrbTcDQZGZVxwpGVHVCbr+jkwOS1SL1ZqWwGFHJ0HqzXMSFZzoahXHgN+iVYM4gxpYU66CS0hIDKeBjDZzghgoLT+L2w1xhp2MnZjKV6UyQxC7WEbKG6zNKRAwcwq9P8q38Cs6a8E9c+1ujYckHKxBQ==",
+    "name": "Forge Setup (Windows).exe",
+    "size": 64289015
+  }
 }
