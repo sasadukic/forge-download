@@ -1,10 +1,10 @@
 {
   "mac": {
-    "version": "2026.1221.1213",
+    "version": "2026.1221.1216",
     "build": "2026",
-    "eid": "GXfJfVEdSabA11fu6OE7Tq0qTHrT6oJbmpOiIEr9PCZxEDLNDSpAiS+sTapBUt3oKJii4RI5r9xDWoI95xVT/BuxtT9jnYV/ta8+hzAXMkqHNuVNX3VWb1pa99h7t9D0aSxhVmmLlXjaxKSkwsw1C+LuUWlvO1tAV/O+rEaPrmXnp3O9ZoIdvyVryd0EwozRMsV9GT4h4Id04vkJ+kCkrz5ryx2p8cSl9JvXd4aW0GHvqBwepYZaqngn8lxiDRow4H7QguO4jXHM4ij5xo02yFL+8RdbXaAD7MGhLTBXGhWS0AE2tcjkcqCEg4UzxhLZI7eJjPMsDkx/NvQHoyCVBg==",
+    "eid": "FjF+5U0mkvI0yd7ezEG6/GfG8QZrKh4QmD96uZjhlslhxWMQqiinaKToZ7a5cjQ+IXyU5JQPc6wnFS0EOSHDKWFl3XA394F2NzgSWa+uZM+47eW/SVBzDlbZ/3kP7CN6yzL8Ih+WS0imsCBQoAYBLf1T6pJtPyR7dekh3vSba/cB6x28ehW5msMRbSZJM2getRPOL5zh+uIiSO0bzd5jfeZGST8lvRa2bmad3igZ5oEF77BhkfWHHMEVDjzAEaM3Vi9UDu25AfOa9dEDumjVOZ76wGAD/aZ4DUXz/ubBdCowE2n3IySfwqdmTIdRqMSDcFrct1Gr33DtkYCRVyL1QQ==",
     "name": "Forge (Mac).dmg",
-    "size": 128748697
+    "size": 128748703
   },
   "windows": {
     "version": "2026.1221.0947",
